@@ -10,6 +10,8 @@ Open-source Firecracker microVM sandboxes and managed PostgreSQL, self-hosted.
 [![CI](https://github.com/pandastack-io/pandastack-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/pandastack-io/pandastack-ai/actions/workflows/ci.yml)
 [![GitHub stars](https://img.shields.io/github/stars/pandastack-io/pandastack-ai?style=social)](https://github.com/pandastack-io/pandastack-ai/stargazers)
 
+[Website](https://pandastack.ai) · [Docs](https://docs.pandastack.ai/docs/) · [Hosted version, free to start](https://app.pandastack.ai/signup?ref=github-readme) · [Discord](https://discord.gg/GzxpktHpHD)
+
 <p align="center">
   <img src="docs/assets/dashboard.gif" width="100%" alt="The PandaStack dashboard: every sandbox and database drawn as a line on one clock, a shell opened in a sandbox from the page, and a command bar that takes the CLI's own words" />
 </p>
@@ -217,6 +219,10 @@ This is the **open-source core** of PandaStack. A few things to know before you 
 - **Object-storage coupling.** Snapshot seeds, UFFD memory streaming, and rootfs streaming currently assume GCS (or an S3-compatible store). Other backends need an adapter (see Roadmap).
 - **Deployment is Terraform-first.** Production deploys use the multi-node Terraform envs ([`infra/terraform/envs/dev-aws`](infra/terraform/envs/dev-aws), [`dev-gcp-multi`](infra/terraform/envs/dev-gcp-multi)). The cloud-init/user-data bootstrap scripts are functional scaffolds — review them before a real apply, and expect to adapt AMI/image baking to your environment.
 - **The dashboard animation at the top runs on sample data.** It is the real dashboard from this repository, but the machines, names and timings in it are examples, not measurements, and the one line the shell prints is scripted.
+
+## Hosted version
+
+The same code runs as a hosted service at [pandastack.ai](https://pandastack.ai), with Python and TypeScript SDKs and a CLI. You do not need KVM hosts or object storage of your own to use it. [Sign up, free to start](https://app.pandastack.ai/signup?ref=github-readme).
 
 ## Contributing
 
